@@ -1,10 +1,10 @@
 # Personal Pi-hole blocklist.
 # Author: Dejan Popovic
 
-adrs.hit.gemius.pl
-ams.creativecdn.com
-display.adnativia.com
-cat.fr3.eu.criteo.com
-ad.doubleclick.net
-ad-srv.net
-nitropay-289.b-cdn.net
+||adrs.hit.gemius.pl^
+||ams.creativecdn.com^
+||display.adnativia.com^
+||cat.fr3.eu.criteo.com^
+||ad.doubleclick.net^
+||ad-srv.net^
+||nitropay-289.b-cdn.net^
