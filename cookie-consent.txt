@@ -1,0 +1,44 @@
+# Cookie consent provider blocklist for Pi-hole.
+# Author: Dejan Popovic
+
+# OneTrust
+||cdn.cookielaw.org^
+||geolocation.onetrust.com^
+
+# Cookiebot
+||consent.cookiebot.com^
+||consentcdn.cookiebot.com^
+
+# Didomi
+||sdk.privacy-center.org^
+||api.privacy-center.org^
+
+# Usercentrics
+||app.usercentrics.eu^
+||api.usercentrics.eu^
+||web.cmp.usercentrics.eu^
+||privacy-proxy.usercentrics.eu^
+
+# Quantcast Choice
+||cmp.quantcast.com^
+
+# Sourcepoint
+||cdn.privacy-mgmt.com^
+
+# TrustArc
+||consent.trustarc.com^
+
+# iubenda
+||cdn.iubenda.com^
+
+# CookieYes
+||cdn-cookieyes.com^
+
+# Termly
+||app.termly.io^
+
+# Osano
+||cmp.osano.com^
+
+# Google consent (news sites)
+||fundingchoicesmessages.google.com^
